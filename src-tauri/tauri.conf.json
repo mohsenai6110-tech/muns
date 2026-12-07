@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Muns",
+  "version": "0.1.0",
+  "identifier": "com.muns.desktop",
+  "build": {
+    "beforeDevCommand": "npm run web:dev",
+    "beforeBuildCommand": "npm run web:build",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{
+      "title": "Muns",
+      "width": 1180,
+      "height": 760
+    }],
+    "security": { "csp": null }
+  }
+}
